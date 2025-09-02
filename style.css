@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: rgb(205, 195, 214);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.container{
+     height: 500px;
+    width: 400px;
+    border: 2px solid rgb(40, 147, 224);
+    background-color:rgb(252, 252, 252);
+    border-radius: 7px;
+    display: none;
+/* visibility: hidden; */
+}
+.header{
+    background-color: aquamarine;
+    display: flex;
+    height: 80px;
+    justify-content: space-around;
+
+}
+.same{
+    border: 2px solid black;
+    padding: 10px 20px;
+       
+}
+.hit{
+       display: flex;
+       justify-items: center;
+       align-items: center;
+gap: 10px;
+}
+.bubble_shot{
+    /* border: 2px solid blue; */
+    height: 420px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    gap: 10px;
+  
+    justify-content: center;
+}
+.bubble_small{
+height: 50px;
+
+width: 50px;
+text-align: center;
+border-radius: 50%;
+
+box-shadow: 2px 2px 10px gray;
+}
+span{
+    background-color: aliceblue;
+}
+button
+{
+    height: 30px;
+  background-color: rgb(139, 173, 237);
+  border: none;
+  border-radius: 3px;
+
+   
+}
+button:hover{
+    background-color: aquamarine;
+    border: 2px aquamarine;
+    transform: scale(1.2);
+}
+#done{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+}
+.start_game{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    padding: 20px;
+}
+.start_game button{
+    padding: 10px;
+}
+.visible
+{display: block;
+}
+.hidden
+{
+    /* display: none; */
+    visibility: hidden;
+}
+.break
+{
+  animation: break 0.2s ease;  
+}
+@keyframes break {
+from{
+
+transform: scale(1.2);
+   } 
+   to{
+    transform: scale(0.1);
+   }
+}
